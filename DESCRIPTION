@@ -12,6 +12,10 @@ Description: mafalda provides a set of tools I have developed across different s
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports:
-    pegas
+    pegas,
+    adegenet,
+    ape,
+    vcfR,
+    hierfstat
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.2.1
